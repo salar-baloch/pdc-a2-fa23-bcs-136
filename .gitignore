@@ -1,0 +1,5 @@
+*.pt
+model.pt
+work/
+out/
+__pycache__/

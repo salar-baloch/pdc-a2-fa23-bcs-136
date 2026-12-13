@@ -1,0 +1,17 @@
+{
+  "id": "salarabdullah77/food101-train",
+  "title": "food101-train",
+  "code_file": "train.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "dansbecker/food-101",
+    "salarabdullah77/food101-ckpt",
+    "salarabdullah77/food101-batches"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}
