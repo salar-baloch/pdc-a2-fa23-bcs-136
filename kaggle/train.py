@@ -35,9 +35,10 @@ def split(seed, food_dir, tr=0.70, te=0.20):
     return train, test, reserved
 
 # ---------- locate things under /kaggle/input (depth-limited walk) ----------
-def find(pred, root="/kaggle/input", depth=4):
+def find(pred, root="/kaggle/input", depth=7):
     root = Path(root); base = len(root.parts)
     for d, dirs, files in os.walk(root):
+        dirs[:] = [x for x in dirs if x != "images"]
         if len(Path(d).parts) - base >= depth: dirs[:] = []
         hit = pred(Path(d), dirs, files)
         if hit: return hit
